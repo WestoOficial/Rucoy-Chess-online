@@ -158,7 +158,6 @@ wss.on('connection', ws => {
   ws.on('close', () => leave(ws));
 });
 
-server.listen(PORT, () => {
-  console.log(`Xadrez rodando em http://localhost:${PORT}`);
-  console.log('Em outro dispositivo da mesma rede, use o IP deste computador, ex.: http://192.168.0.10:' + PORT);
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`Xadrez rodando na porta ${PORT}`);
 });
